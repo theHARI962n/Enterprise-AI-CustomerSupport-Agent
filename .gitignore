@@ -4,3 +4,8 @@ __pycache__/
 *.pyc
 .vscode/
 faiss_index/
+
+.DS_Store
+project.md
+streamlit_app.pyc
+frontend/
