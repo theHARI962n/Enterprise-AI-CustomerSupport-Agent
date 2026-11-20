@@ -1,13 +1,11 @@
 from typing import TypedDict, NotRequired
-from langchain_core.documents import Document
-
-from typing import TypedDict, NotRequired
-
 
 class SupportState(TypedDict):
     ticket: str
 
     intent: NotRequired[str]
+
+    retrieved_documents: NotRequired[list[dict]]
 
     knowledge: NotRequired[str]
 
