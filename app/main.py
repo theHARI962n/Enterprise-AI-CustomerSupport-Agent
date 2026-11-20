@@ -17,6 +17,9 @@ def run_test():
     print("\n--- Result ---")
     print(f"Final State: {final_state}")
     print(f"Detected Intent: {final_state.get('intent')}")
+    print(f"Intent: {final_state.get('intent')}")
+    print("\nExtracted Knowledge:")
+    print(final_state.get('knowledge'))
 
 if __name__ == "__main__":
     run_test()
