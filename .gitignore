@@ -7,5 +7,5 @@ faiss_index/
 
 .DS_Store
 project.md
-streamlit_app.pyc
+streamlit_app.py
 frontend/
