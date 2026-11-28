@@ -70,7 +70,10 @@ if __name__ == "__main__":
 
     print("\n🚀 Running Customer Support Graph...")
 
-    result = graph.invoke(initial_state)
+    result = graph.invoke(
+    initial_state,
+    config={"recursion_limit": 12}
+    )
 
     print("\n==============================")
     print("       FINAL RESULT")
@@ -87,3 +90,9 @@ if __name__ == "__main__":
 
     print("\nReview:")
     print(result["review"])
+
+    print("\nRetrieved Documents:")
+    for doc in result.get("retrieved_documents", []):
+        print(doc["source"])
+        print(doc["content"])
+        print("---")

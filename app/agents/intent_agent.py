@@ -16,5 +16,5 @@ def intent_agent(state: SupportState):
     result = structured_llm.invoke(prompt)
 
     return {
-        "intent": result.intent
+        "intent": result.intent.value
     }

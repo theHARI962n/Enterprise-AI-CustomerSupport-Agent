@@ -9,3 +9,4 @@ faiss_index/
 project.md
 streamlit_app.py
 frontend/
+faiss_index_astercart/
